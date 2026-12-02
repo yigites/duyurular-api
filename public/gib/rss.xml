@@ -4,7 +4,7 @@
         <description><![CDATA[Gelir İdaresi Başkanlığı güncel duyurularından oluşan RSS]]></description>
         <link>https://yigites.github.io/duyurular-api/gib</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 30 Nov 2026 18:18:33 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 01:08:28 GMT</lastBuildDate>
         <atom:link href="https://yigites.github.io/duyurular-api/gib/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[tr]]></language>
         <item>
@@ -14,6 +14,54 @@
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19081_2025_vergilendirme_donemine_iliskin_en_fazla_vergi_beyan_eden_mukellefler_aciklandi</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[TUTAK BELEDİYE BAŞKANLIĞI ZİYARET EDİLEREK BKMYS GEÇİŞ SÜRECİ HAKKINDA BİLGİLENDİRME YAPILDI]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19630_tutak_belediye_baskanligi_ziyaret_edilerek_bkmys_gecis_sureci_hakkinda_bilgilendirme_yapildi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19630_tutak_belediye_baskanligi_ziyaret_edilerek_bkmys_gecis_sureci_hakkinda_bilgilendirme_yapildi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[İŞ GÜCÜ UYUM PROGRAMI (İUP) KURA ÇEKİLİŞİ SONUÇLARI]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19628_is_gucu_uyum_programi_iup_kura_cekilisi_sonuclari</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19628_is_gucu_uyum_programi_iup_kura_cekilisi_sonuclari</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Halkbank Bağlar Şube Müdürü Sn. Ferda ÖRER ve Bireysel Müşteri İlişkileri Yetkilisi Sn. Ezgi YİĞİT, Defterdarımız Sn. Cemil MÜSEVİTOĞLU'nu Ziyaret Etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19629_halkbank_baglar_sube_muduru_sn._ferda_orer_ve_bireysel_musteri_iliskileri_yetkilisi_sn._ezgi_yigit%2C_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19629_halkbank_baglar_sube_muduru_sn._ferda_orer_ve_bireysel_musteri_iliskileri_yetkilisi_sn._ezgi_yigit%2C_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[KESK Sekreteri Sn. Bahadır BERDİCİOĞLU,  Defterdarımız Sn. Recep SERDAR'ı Ziyaret Etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19626_kesk_sekreteri_sn._bahadir_berdicioglu%2C__defterdarimiz_sn._recep_serdari_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19626_kesk_sekreteri_sn._bahadir_berdicioglu%2C__defterdarimiz_sn._recep_serdari_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Geçen Sene Başlayan ve Geleneksel Hale Getirilmesi Planlanan Bowling Turnuvamızın İkincisi Düzenlendi.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19627_gecen_sene_baslayan_ve_geleneksel_hale_getirilmesi_planlanan_bowling_turnuvamizin_ikincisi_duzenlendi.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19627_gecen_sene_baslayan_ve_geleneksel_hale_getirilmesi_planlanan_bowling_turnuvamizin_ikincisi_duzenlendi.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Ulaştırma Servisinde Görevli Çalışma Arkadaşlarımız 30 Kasım Dünya Şoförler Günü Nedeniyle Defterdarımız Sn. Cemil MÜSEVİTOĞLU'nu Makamında Ziyaret Etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19623_ulastirma_servisinde_gorevli_calisma_arkadaslarimiz_30_kasim_dunya_soforler_gunu_nedeniyle_defterdarimiz_sn._cemil_musevitoglunu_makaminda_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19623_ulastirma_servisinde_gorevli_calisma_arkadaslarimiz_30_kasim_dunya_soforler_gunu_nedeniyle_defterdarimiz_sn._cemil_musevitoglunu_makaminda_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[İŞ GÜCÜ UYUM PROGRAMI (İUP) KURA ÇEKİLİŞİ GERÇEKLEŞTİRİLMİŞTİR]]></title>
@@ -156,6 +204,14 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19615_defterdarligimiz_toplanti_salonunda_2026_ekim_ayi_icindeki_mevzuat_degisikliklerine_iliskin_sunum_ve_degerlendirme_toplantisi_yapilmistir.</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19615_defterdarligimiz_toplanti_salonunda_2026_ekim_ayi_icindeki_mevzuat_degisikliklerine_iliskin_sunum_ve_degerlendirme_toplantisi_yapilmistir.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Defterdarımız İlhan KARAYILAN Antalya Ticaret ve Sanayi Odası Yönetim Kurulu Başkanlığına seçilen Berkay BAHAR'ı ziyaret ederek yeni görevinde başarılar diledi.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19622_defterdarimiz_ilhan_karayilan_antalya_ticaret_ve_sanayi_odasi_yonetim_kurulu_baskanligina_secilen_berkay_bahari_ziyaret_ederek_yeni_gorevinde_basarilar_diledi.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19622_defterdarimiz_ilhan_karayilan_antalya_ticaret_ve_sanayi_odasi_yonetim_kurulu_baskanligina_secilen_berkay_bahari_ziyaret_ederek_yeni_gorevinde_basarilar_diledi.</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
         </item>
@@ -344,68 +400,12 @@
             <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[AĞRI TİCARET BORSASINDAN DEFTERDARLIĞIMIZA ZİYARET]]></title>
+            <title><![CDATA[Adapazarı İlkokulunda Vergi Bilinci Eğitimi Verildi]]></title>
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19567_agri_ticaret_borsasindan_defterdarligimiza_ziyaret</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19567_agri_ticaret_borsasindan_defterdarligimiza_ziyaret</guid>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19625_adapazari_ilkokulunda_vergi_bilinci_egitimi_verildi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19625_adapazari_ilkokulunda_vergi_bilinci_egitimi_verildi</guid>
             <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Düzce Vergi Dairesi Müdürlüğümüzün faaliyetlerinin değerlendirilmesi amacıyla birim amirlerinin katılımıyla 25.11.2026 tarihinde Defterdarlığımızda değerlendirme toplantısı yapıldı.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19577_duzce_vergi_dairesi_mudurlugumuzun_faaliyetlerinin_degerlendirilmesi_amaciyla_birim_amirlerinin_katilimiyla_25.11.2026_tarihinde_defterdarligimizda_degerlendirme_toplantisi_yapildi.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19577_duzce_vergi_dairesi_mudurlugumuzun_faaliyetlerinin_degerlendirilmesi_amaciyla_birim_amirlerinin_katilimiyla_25.11.2026_tarihinde_defterdarligimizda_degerlendirme_toplantisi_yapildi.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Vergi Bilincini Geliştirme Etkinlikleri]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19572_vergi_bilincini_gelistirme_etkinlikleri</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19572_vergi_bilincini_gelistirme_etkinlikleri</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Kamu-Sen Antalya İl Temsilcisi ve Türk Büro-Sen Antalya Şube Başkanı Yılmaz DANABAŞOĞULLARI , Şube Bşk Yardımcıları Mehmet ÖZDEMİR, Gelir Uzmanı Yusuf ERKEN ve Gelir Uzmanı Oğuzhan KARA Defterdarımız İlhan KARAYILAN'ı ziyaret etti.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19566_kamusen_antalya_il_temsilcisi_ve_turk_burosen_antalya_sube_baskani_yilmaz_danabasogullari_%2C_sube_bsk_yardimcilari_mehmet_ozdemir%2C_gelir_uzmani_yusuf_erken_ve_gelir_uzmani_oguzhan_kara_defterdarimiz_ilhan_karayilani_ziyaret_etti.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19566_kamusen_antalya_il_temsilcisi_ve_turk_burosen_antalya_sube_baskani_yilmaz_danabasogullari_%2C_sube_bsk_yardimcilari_mehmet_ozdemir%2C_gelir_uzmani_yusuf_erken_ve_gelir_uzmani_oguzhan_kara_defterdarimiz_ilhan_karayilani_ziyaret_etti.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Demre ve Manavgat Vergi Dairesi Müdürlüklerine atanan Vergi Dairesi Müdür Yardımcılarımız, Defterdarımız İlhan KARAYILAN'ı ziyaret etti.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19565_demre_ve_manavgat_vergi_dairesi_mudurluklerine_atanan_vergi_dairesi_mudur_yardimcilarimiz%2C_defterdarimiz_ilhan_karayilani_ziyaret_etti.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19565_demre_ve_manavgat_vergi_dairesi_mudurluklerine_atanan_vergi_dairesi_mudur_yardimcilarimiz%2C_defterdarimiz_ilhan_karayilani_ziyaret_etti.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Defterdarlığımız konferans salonunda, Defterdarlık personelimize Aile ve Sosyal Hizmetler Müdürlüğünce koruyucu aile farkındalık çalışmaları ile ilgili seminer düzenlenmiştir.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19570_defterdarligimiz_konferans_salonunda%2C_defterdarlik_personelimize_aile_ve_sosyal_hizmetler_mudurlugunce_koruyucu_aile_farkindalik_calismalari_ile_ilgili_seminer_duzenlenmistir.__</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19570_defterdarligimiz_konferans_salonunda%2C_defterdarlik_personelimize_aile_ve_sosyal_hizmetler_mudurlugunce_koruyucu_aile_farkindalik_calismalari_ile_ilgili_seminer_duzenlenmistir.__</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Çorum Defterdarı Sayın Erkan CİĞER Başkanlığında 2026 Yılı Genel Değerlendirilmesi İle Başkanlığımızın Hedef ve Gerçekleşme Sonuçlarına İlişkinToplantı Gerçekleştirilmiştir.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19562_corum_defterdari_sayin_erkan_ciger_baskanliginda_2026_yili_genel_degerlendirilmesi_ile_baskanligimizin_hedef_ve_gerceklesme_sonuclarina_iliskintoplanti_gerceklestirilmistir.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19562_corum_defterdari_sayin_erkan_ciger_baskanliginda_2026_yili_genel_degerlendirilmesi_ile_baskanligimizin_hedef_ve_gerceklesme_sonuclarina_iliskintoplanti_gerceklestirilmistir.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Defterdarımız Sayın Mustafa KURT,  Harran Vergi Dairesi Müdürlüğünü ve Akçakale Vergi Dairesi Müdürlüğünü Ziyaret Etti.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19564_defterdarimiz_sayin_mustafa_kurt%2C__harran_vergi_dairesi_mudurlugunu_ve_akcakale_vergi_dairesi_mudurlugunu_ziyaret_etti.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19564_defterdarimiz_sayin_mustafa_kurt%2C__harran_vergi_dairesi_mudurlugunu_ve_akcakale_vergi_dairesi_mudurlugunu_ziyaret_etti.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+            <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
