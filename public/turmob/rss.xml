@@ -4,9 +4,17 @@
         <description><![CDATA[TÜRMOB Haberler sayfasındaki duyuruların RSS versiyonu]]></description>
         <link>https://yigites.github.io/duyurular-api/turmob</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 07 Dec 2026 18:24:24 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 17:38:14 GMT</lastBuildDate>
         <atom:link href="https://yigites.github.io/duyurular-api/turmob/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[tr]]></language>
+        <item>
+            <title><![CDATA[TSRS Kapsamında Finansal Etki Analizi ve Finansal Tablolarla Bağlantı Uygulamalı Teknik Eğitimi Başlıyor!]]></title>
+            <description><![CDATA[Kaynak: turmob.org.tr]]></description>
+            <link>https://www.turmob.org.tr/haberler/08620937-f612-4867-9e7b-54027b30d1a5/tsrs-kapsaminda-finansal-etki-analizi-ve-finansal-tablolarla-baglanti-uygulamali-teknik-egitimi-basl</link>
+            <guid isPermaLink="true">https://www.turmob.org.tr/haberler/08620937-f612-4867-9e7b-54027b30d1a5/tsrs-kapsaminda-finansal-etki-analizi-ve-finansal-tablolarla-baglanti-uygulamali-teknik-egitimi-basl</guid>
+            <category><![CDATA[TURMOB Haberler]]></category>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[KGK Kurumsal Sürdürülebilirlik Raporlama Uzmanlığı Eğitimi (MERSİN)]]></title>
             <description><![CDATA[Kaynak: turmob.org.tr]]></description>
@@ -76,14 +84,6 @@
             <description><![CDATA[Kaynak: turmob.org.tr]]></description>
             <link>https://www.turmob.org.tr/haberler/37b0b045-30d7-4260-a3f7-45f48bad0334/stratejik-insan-kaynaklari-uzmanligi-sertifika-programi</link>
             <guid isPermaLink="true">https://www.turmob.org.tr/haberler/37b0b045-30d7-4260-a3f7-45f48bad0334/stratejik-insan-kaynaklari-uzmanligi-sertifika-programi</guid>
-            <category><![CDATA[TURMOB Haberler]]></category>
-            <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Meslektaşlarımıza Yeşil Pasaport İçin Kanun Teklifi TBMM'de!]]></title>
-            <description><![CDATA[Kaynak: turmob.org.tr]]></description>
-            <link>https://www.turmob.org.tr/haberler/55e5562d-3bb1-411b-959a-b878c7cb5573/meslektaslarimiza-yesil-pasaport-icin-kanun-teklifi-tbmm-de-</link>
-            <guid isPermaLink="true">https://www.turmob.org.tr/haberler/55e5562d-3bb1-411b-959a-b878c7cb5573/meslektaslarimiza-yesil-pasaport-icin-kanun-teklifi-tbmm-de-</guid>
             <category><![CDATA[TURMOB Haberler]]></category>
             <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
         </item>
