@@ -4,7 +4,7 @@
         <description><![CDATA[Gelir İdaresi Başkanlığı güncel duyurularından oluşan RSS]]></description>
         <link>https://yigites.github.io/duyurular-api/gib</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 08 Dec 2026 17:38:10 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 19:55:51 GMT</lastBuildDate>
         <atom:link href="https://yigites.github.io/duyurular-api/gib/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[tr]]></language>
         <item>
@@ -14,6 +14,62 @@
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19081_2025_vergilendirme_donemine_iliskin_en_fazla_vergi_beyan_eden_mukellefler_aciklandi</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Vergi Dairesi Müdürlüğü Sınavı Sonucu Açıklandı]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19729_vergi_dairesi_mudurlugu_sinavi_sonucu_aciklandi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19729_vergi_dairesi_mudurlugu_sinavi_sonucu_aciklandi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Doğa Koruma ve Milli Parklar 4. Bölge Müdürlüğü Ziyareti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19727_doga_koruma_ve_milli_parklar_4._bolge_mudurlugu_ziyareti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19727_doga_koruma_ve_milli_parklar_4._bolge_mudurlugu_ziyareti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Defterdarımız Sayın Doğan ADIGÜZEL, Gelir İdaresi Grup Müdürümüz Sayın Murat DÖNMEZ ile beraberindeki heyet, Kırklareli Ticaret ve Sanayi Odası Yönetim Kurulu Başkanı Sayın İsmail Hakkı ÖZSAN'ı  ziyaret ettiler.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19716_defterdarimiz_sayin_dogan_adiguzel%2C_gelir_idaresi_grup_mudurumuz_sayin_murat_donmez_ile_beraberindeki_heyet%2C_kirklareli_ticaret_ve_sanayi_odasi_yonetim_kurulu_baskani_sayin_ismail_hakki_ozsani__ziyaret_ettiler.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19716_defterdarimiz_sayin_dogan_adiguzel%2C_gelir_idaresi_grup_mudurumuz_sayin_murat_donmez_ile_beraberindeki_heyet%2C_kirklareli_ticaret_ve_sanayi_odasi_yonetim_kurulu_baskani_sayin_ismail_hakki_ozsani__ziyaret_ettiler.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Prof.Dr. Tansu Çiller Ticaret ve Meslek Lisesinde Vergi Bilinci Eğitimi ve Kariyer Günü Semineri Düzenlenmiştir]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19724_prof.dr._tansu_ciller_ticaret_ve_meslek_lisesinde_vergi_bilinci_egitimi_ve_kariyer_gunu_semineri_duzenlenmistir</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19724_prof.dr._tansu_ciller_ticaret_ve_meslek_lisesinde_vergi_bilinci_egitimi_ve_kariyer_gunu_semineri_duzenlenmistir</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Çorum Genç İş Adamları Derneği (Çorum GİAD) Yönetim Kurulu Başkanı Kadir Burak KÜÇÜKBENLİ ve Beraberindeki Heyet, Çorum Defterdarı Sayın Erkan CİĞER’i Makamında Ziyaret Etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19726_corum_genc_is_adamlari_dernegi_corum_giad_yonetim_kurulu_baskani_kadir_burak_kucukbenli_ve_beraberindeki_heyet%2C_corum_defterdari_sayin_erkan_cigeri_makaminda_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19726_corum_genc_is_adamlari_dernegi_corum_giad_yonetim_kurulu_baskani_kadir_burak_kucukbenli_ve_beraberindeki_heyet%2C_corum_defterdari_sayin_erkan_cigeri_makaminda_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Defterdar V. Sayın Sinan GÜNGÖR’den Organize Sanayi Bölgesi Yönetim Kuruluna ve Mükelleflerimize Ziyaret]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19728_defterdar_v._sayin_sinan_gungorden_organize_sanayi_bolgesi_yonetim_kuruluna_ve_mukelleflerimize_ziyaret</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19728_defterdar_v._sayin_sinan_gungorden_organize_sanayi_bolgesi_yonetim_kuruluna_ve_mukelleflerimize_ziyaret</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[7440 Sayılı Yapılandırma Kanunu Taksit Ödemelerine İlişkin Duyuru]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19720_7440_sayili_yapilandirma_kanunu_taksit_odemelerine_iliskin_duyuru</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19720_7440_sayili_yapilandirma_kanunu_taksit_odemelerine_iliskin_duyuru</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Defterdarımız Sayın Doğan ADIGÜZEL ve beraberindeki heyet, Kırklareli Valisi Sayın Mehmet Ali ÖZKAN'a hayırlı olsun ziyaretinde bulundu.]]></title>
@@ -72,6 +128,14 @@
             <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Samsun İl Jandarma Komutanı Sayın Bahittin Murat YAKIN, Defterdarımız Sayın Halil İbrahim TEMİZ'i Ziyaret Etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19719_samsun_il_jandarma_komutani_sayin_bahittin_murat_yakin%2C_defterdarimiz_sayin_halil_ibrahim_temizi_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19719_samsun_il_jandarma_komutani_sayin_bahittin_murat_yakin%2C_defterdarimiz_sayin_halil_ibrahim_temizi_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[21 Seri Nolu Tahsilat Genel Tebliği, Değerlendirme Toplantısı Defterdarımız Sn. Cemil MÜSEVİTOĞLU Başkanlığında Yapıldı.]]></title>
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19705_21_seri_nolu_tahsilat_genel_tebligi%2C_degerlendirme_toplantisi_defterdarimiz_sn._cemil_musevitoglu_baskanliginda_yapildi.</link>
@@ -84,6 +148,14 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19701_vergi_borclarinin_yillik_18_oraninda_tecil_faiziyle_taksitlendirilmesi</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19701_vergi_borclarinin_yillik_18_oraninda_tecil_faiziyle_taksitlendirilmesi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Çorum Defterdarı Sayın Erkan CİĞER, Erol Olçok Eğitim ve Araştırma Hastanesi Beşhekimi Sayın Muhammed GÖMEÇ'i ziyaret etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19718_corum_defterdari_sayin_erkan_ciger%2C_erol_olcok_egitim_ve_arastirma_hastanesi_beshekimi_sayin_muhammed_gomeci_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19718_corum_defterdari_sayin_erkan_ciger%2C_erol_olcok_egitim_ve_arastirma_hastanesi_beshekimi_sayin_muhammed_gomeci_ziyaret_etti.</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
         </item>
@@ -116,6 +188,14 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19695_stratejik_hedefler_ve_guclu_mali_yonetim_icin_bir_aradayiz</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19695_stratejik_hedefler_ve_guclu_mali_yonetim_icin_bir_aradayiz</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Tokat Ticaret ve Sanayi Odasına ziyaret.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19721_tokat_ticaret_ve_sanayi_odasina_ziyaret.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19721_tokat_ticaret_ve_sanayi_odasina_ziyaret.</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
         </item>
@@ -156,6 +236,14 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19689_vefat_eden_calisma_arkadasimiz_kadriye_yarar_icin_defterdarligimiz_protokol_girisinde_toren_duzenlendi.</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19689_vefat_eden_calisma_arkadasimiz_kadriye_yarar_icin_defterdarligimiz_protokol_girisinde_toren_duzenlendi.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Defterdarlığımız konferans salonunda, denetim ve yoklama görevini icra eden personelimize " Yetkisiz Döviz Alım Satımına Yönelik Denetimleri " hakkında eğitim düzenlenmiştir.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19722_defterdarligimiz_konferans_salonunda%2C_denetim_ve_yoklama_gorevini_icra_eden_personelimize__yetkisiz_doviz_alim_satimina_yonelik_denetimleri__hakkinda_egitim_duzenlenmistir.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19722_defterdarligimiz_konferans_salonunda%2C_denetim_ve_yoklama_gorevini_icra_eden_personelimize__yetkisiz_doviz_alim_satimina_yonelik_denetimleri__hakkinda_egitim_duzenlenmistir.</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
         </item>
@@ -316,94 +404,6 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19668_tahsilat_degerlendirme_toplantisi</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19668_tahsilat_degerlendirme_toplantisi</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[MÜKELLEF ZİYARETİ]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19660_mukellef_ziyareti</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19660_mukellef_ziyareti</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Özel Ümit Hastanesi  Halkla İlişkiler Müdürü Sn. Gülay ÖZLER ve Kurumsal İletişim Personeli Sn. Mustafa CANLI, Defterdarımız Sn. Cemil MÜSEVİTOĞLU'nu Ziyaret Etti.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19658_ozel_umit_hastanesi__halkla_iliskiler_muduru_sn._gulay_ozler_ve_kurumsal_iletisim_personeli_sn._mustafa_canli%2C_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19658_ozel_umit_hastanesi__halkla_iliskiler_muduru_sn._gulay_ozler_ve_kurumsal_iletisim_personeli_sn._mustafa_canli%2C_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Akçakoca, Cumayeri, Çilimli, Gölyaka, Gümüşova, Kaynaşlı ve Yığılca Vergi Dairesi Müdürlüklerimizin faaliyetlerinin değerlendirilmesi amacıyla birim amirlerinin katılımıyla Defterdarlığımızda değerlendirme toplantıları yapıldı.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19670_akcakoca%2C_cumayeri%2C_cilimli%2C_golyaka%2C_gumusova%2C_kaynasli_ve_yigilca_vergi_dairesi_mudurluklerimizin_faaliyetlerinin_degerlendirilmesi_amaciyla_birim_amirlerinin_katilimiyla_defterdarligimizda_degerlendirme_toplantilari_yapildi.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19670_akcakoca%2C_cumayeri%2C_cilimli%2C_golyaka%2C_gumusova%2C_kaynasli_ve_yigilca_vergi_dairesi_mudurluklerimizin_faaliyetlerinin_degerlendirilmesi_amaciyla_birim_amirlerinin_katilimiyla_defterdarligimizda_degerlendirme_toplantilari_yapildi.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[MÜSİAD Şube Başkanı Av. Sn. Oğuz ÖZDEMİR  VE ESMİAD Şube Başkanı Sn. Oğuz SİNLENMEZ Defterdarımız Sn. Cemil MÜSEVİTOĞLU'nu Ziyaret Etti.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19657_musiad_sube_baskani_av._sn._oguz_ozdemir__ve_esmiad_sube_baskani_sn._oguz_sinlenmez_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19657_musiad_sube_baskani_av._sn._oguz_ozdemir__ve_esmiad_sube_baskani_sn._oguz_sinlenmez_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[03.12.2026 TARİHLİ RESMİ GAZETEDE YAYIMLANAN TAHSİLAT GENEL TEBLİĞİ (Seri: B Sıra No: 21) DUYURUSU]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19656_03.12.2026_tarihli_resmi_gazetede_yayimlanan_tahsilat_genel_tebligi_seri%3A_b_sira_no%3A_21_duyurusu</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19656_03.12.2026_tarihli_resmi_gazetede_yayimlanan_tahsilat_genel_tebligi_seri%3A_b_sira_no%3A_21_duyurusu</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Engelli personellerimiz Defterdarlık makamında ağırlandı.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19659_engelli_personellerimiz_defterdarlik_makaminda_agirlandi.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19659_engelli_personellerimiz_defterdarlik_makaminda_agirlandi.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Vergi Dairesi Müdürleri ile Tahsilat Değerlendirme Toplantısı]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19678__vergi_dairesi_mudurleri_ile_tahsilat_degerlendirme_toplantisi</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19678__vergi_dairesi_mudurleri_ile_tahsilat_degerlendirme_toplantisi</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Tahsilat Genel Tebliği (Seri:B Sıra No:21) Resmi Gazete’de Yayımlandı]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19651_tahsilat_genel_tebligi_seri%3Ab_sira_no%3A21_resmi_gazetede_yayimlandi</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19651_tahsilat_genel_tebligi_seri%3Ab_sira_no%3A21_resmi_gazetede_yayimlandi</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Vali Yardımcısı Sn. Abdulhamit KARACA, Defterdarımız Sn. Cemil MÜSEVİTOĞLU'nu Ziyaret Etti.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19655_vali_yardimcisi_sn._abdulhamit_karaca%2C_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19655_vali_yardimcisi_sn._abdulhamit_karaca%2C_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Defterdarımız Sayın Reyhan KÖKCÜ, Defterdarlığımızda Muhasebe Müdürü olarak göreve başlayan Sayın Yeliz HABİPOĞLU'nu ziyaret ederek çalışma hayatında başarılar dilemiştir.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19652_defterdarimiz_sayin_reyhan_kokcu%2C_defterdarligimizda_muhasebe_muduru_olarak_goreve_baslayan_sayin_yeliz_habipoglunu_ziyaret_ederek_calisma_hayatinda_basarilar_dilemistir.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19652_defterdarimiz_sayin_reyhan_kokcu%2C_defterdarligimizda_muhasebe_muduru_olarak_goreve_baslayan_sayin_yeliz_habipoglunu_ziyaret_ederek_calisma_hayatinda_basarilar_dilemistir.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Defterdarlığımızca Karabük Final Okulunda Vergi Bilinci Eğitimi Semineri düzenlendi.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19650_defterdarligimizca_karabuk_final_okulunda_vergi_bilinci_egitimi_semineri_duzenlendi.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19650_defterdarligimizca_karabuk_final_okulunda_vergi_bilinci_egitimi_semineri_duzenlendi.</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
         </item>
