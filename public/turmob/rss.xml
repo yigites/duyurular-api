@@ -4,9 +4,17 @@
         <description><![CDATA[TÜRMOB Haberler sayfasındaki duyuruların RSS versiyonu]]></description>
         <link>https://yigites.github.io/duyurular-api/turmob</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 10 Dec 2026 21:56:12 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 22:50:06 GMT</lastBuildDate>
         <atom:link href="https://yigites.github.io/duyurular-api/turmob/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[tr]]></language>
+        <item>
+            <title><![CDATA[Bağımsız Denetçiler İçin KGK Onaylı Sürekli Uzaktan Eğitim Programları Başlıyor]]></title>
+            <description><![CDATA[Kaynak: turmob.org.tr]]></description>
+            <link>https://www.turmob.org.tr/haberler/4c93f152-2578-4273-9f41-1065716322fe/bagimsiz-denetciler-icin-kgk-onayli-surekli-uzaktan-egitim-programlari-basliyor</link>
+            <guid isPermaLink="true">https://www.turmob.org.tr/haberler/4c93f152-2578-4273-9f41-1065716322fe/bagimsiz-denetciler-icin-kgk-onayli-surekli-uzaktan-egitim-programlari-basliyor</guid>
+            <category><![CDATA[TURMOB Haberler]]></category>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[TSRS Kapsamında Finansal Etki Analizi ve Finansal Tablolarla Bağlantı Uygulamalı Teknik Eğitimi Başlıyor!]]></title>
             <description><![CDATA[Kaynak: turmob.org.tr]]></description>
@@ -78,14 +86,6 @@
             <guid isPermaLink="true">https://www.turmob.org.tr/haberler/ac5e0024-4b9a-45c6-b7e3-b0d9adf7c288/kooperatifler-icin-dis-denetci-egitimleri-devam-ediyor---kasim-2026</guid>
             <category><![CDATA[TURMOB Haberler]]></category>
             <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Stratejik İnsan Kaynakları Uzmanlığı Sertifika Programı]]></title>
-            <description><![CDATA[Kaynak: turmob.org.tr]]></description>
-            <link>https://www.turmob.org.tr/haberler/37b0b045-30d7-4260-a3f7-45f48bad0334/stratejik-insan-kaynaklari-uzmanligi-sertifika-programi</link>
-            <guid isPermaLink="true">https://www.turmob.org.tr/haberler/37b0b045-30d7-4260-a3f7-45f48bad0334/stratejik-insan-kaynaklari-uzmanligi-sertifika-programi</guid>
-            <category><![CDATA[TURMOB Haberler]]></category>
-            <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>

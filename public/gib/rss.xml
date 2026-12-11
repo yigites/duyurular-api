@@ -4,7 +4,7 @@
         <description><![CDATA[Gelir İdaresi Başkanlığı güncel duyurularından oluşan RSS]]></description>
         <link>https://yigites.github.io/duyurular-api/gib</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 10 Dec 2026 21:56:08 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 22:50:03 GMT</lastBuildDate>
         <atom:link href="https://yigites.github.io/duyurular-api/gib/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[tr]]></language>
         <item>
@@ -16,10 +16,122 @@
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[28 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Destek Personeli (Şoför) Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19759_28_aralik_2026_tarihinde_yapilacak_sozlesmeli_destek_personeli_sofor_giris_sinavina_katilacak_adaylar_ile_sinav_giris_yeri_aciklandi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19759_28_aralik_2026_tarihinde_yapilacak_sozlesmeli_destek_personeli_sofor_giris_sinavina_katilacak_adaylar_ile_sinav_giris_yeri_aciklandi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[24 - 28 Aralık 2026 Tarihleri Arasında Yapılacak Sözleşmeli Destek Personeli (Hizmetli) Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19758_24__28_aralik_2026_tarihleri_arasinda_yapilacak_sozlesmeli_destek_personeli_hizmetli_giris_sinavina_katilacak_adaylar_ile_sinav_giris_yeri_aciklandi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19758_24__28_aralik_2026_tarihleri_arasinda_yapilacak_sozlesmeli_destek_personeli_hizmetli_giris_sinavina_katilacak_adaylar_ile_sinav_giris_yeri_aciklandi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[23 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Tekniker Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19757_23_aralik_2026_tarihinde_yapilacak_sozlesmeli_tekniker_giris_sinavina_katilacak_adaylar_ile_sinav_giris_yeri_aciklandi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19757_23_aralik_2026_tarihinde_yapilacak_sozlesmeli_tekniker_giris_sinavina_katilacak_adaylar_ile_sinav_giris_yeri_aciklandi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[22 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19756_22_aralik_2026_tarihinde_yapilacak_sozlesmeli_koruma_ve_guvenlik_gorevlisi_giris_sinavina_katilacak_adaylar_ile_sinav_giris_yeri_aciklandi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19756_22_aralik_2026_tarihinde_yapilacak_sozlesmeli_koruma_ve_guvenlik_gorevlisi_giris_sinavina_katilacak_adaylar_ile_sinav_giris_yeri_aciklandi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[21 Aralık 2026 Tarihinde Yapılacak Sözleşmeli Avukat Giriş Sınavına Katılacak Adaylar ile Sınav Giriş Yeri Açıklandı]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19754_21_aralik_2026_tarihinde_yapilacak_sozlesmeli_avukat_giris_sinavina_katilacak_adaylar_ile_sinav_giris_yeri_aciklandi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19754_21_aralik_2026_tarihinde_yapilacak_sozlesmeli_avukat_giris_sinavina_katilacak_adaylar_ile_sinav_giris_yeri_aciklandi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[2 Eylül Gazetesi Yazarı Sn. Can HACIOĞLU, Defterdarımız Sn. Cemil MÜSEVİTOĞLU'nu Ziyaret Etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19753_2_eylul_gazetesi_yazari_sn._can_hacioglu%2C_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19753_2_eylul_gazetesi_yazari_sn._can_hacioglu%2C_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Eskişehir Sanayi Odası Yönetim Kurulu Başkan Yardımcısı Sn. Furkan AY Defterdarımız Sn. Cemil MÜSEVİTOĞLU'nu Ziyaret Etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19752_eskisehir_sanayi_odasi_yonetim_kurulu_baskan_yardimcisi_sn._furkan_ay_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19752_eskisehir_sanayi_odasi_yonetim_kurulu_baskan_yardimcisi_sn._furkan_ay_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Van Ticaret Borsası Yönetim Kurulu Başkanı Sayın Nayif SÜER ve Yönetim Kurulundan oluşan heyetin Defterdarlığımıza ziyareti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19748_van_ticaret_borsasi_yonetim_kurulu_baskani_sayin_nayif_suer_ve_yonetim_kurulundan_olusan_heyetin_defterdarligimiza_ziyareti._</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19748_van_ticaret_borsasi_yonetim_kurulu_baskani_sayin_nayif_suer_ve_yonetim_kurulundan_olusan_heyetin_defterdarligimiza_ziyareti._</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Cumhuriyet Savcısı Sn. Mehmet ÖZEL, Defterdarımız Sn. Cemil MÜSEVİTOĞLU'na Veda Ziyaretinde Bulundu.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19747_cumhuriyet_savcisi_sn._mehmet_ozel%2C_defterdarimiz_sn._cemil_musevitogluna_veda_ziyaretinde_bulundu.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19747_cumhuriyet_savcisi_sn._mehmet_ozel%2C_defterdarimiz_sn._cemil_musevitogluna_veda_ziyaretinde_bulundu.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[İŞGÜCÜ UYUM PROGRAMI (İUP) DUYURUSU !!!]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19746_isgucu_uyum_programi_iup_duyurusu_</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19746_isgucu_uyum_programi_iup_duyurusu_</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Adalet ve Kalkınma Partisi İl Başkan Yardımcısı Sn. Mehmet Fatih ÖZLÜ, Defterdarımız Sn. Cemil MÜSEVİTOĞLU'nu Ziyaret Etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19745_adalet_ve_kalkinma_partisi_il_baskan_yardimcisi_sn._mehmet_fatih_ozlu%2C_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19745_adalet_ve_kalkinma_partisi_il_baskan_yardimcisi_sn._mehmet_fatih_ozlu%2C_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Defterdarımız Sn. Cemil MÜSEVİTOĞLU, Atayurt Okulu'nu Ziyaret Etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19742_defterdarimiz_sn._cemil_musevitoglu%2C_atayurt_okulunu_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19742_defterdarimiz_sn._cemil_musevitoglu%2C_atayurt_okulunu_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Defterdarlığımız ve Zonguldak Bülent Ecevit Üniversitesi İİBF İşbirliği ile "Finansal Okuryazarlık, Türk Vergi Sistemi ve Bakanlığımızda Kariyer Fırsatları" Konulu Seminer Düzenlendi.]]></title>
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19741_defterdarligimiz_ve_zonguldak_bulent_ecevit_universitesi_iibf_isbirligi_ile_finansal_okuryazarlik%2C_turk_vergi_sistemi_ve_bakanligimizda_kariyer_firsatlari_konulu_seminer_duzenlendi.</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19741_defterdarligimiz_ve_zonguldak_bulent_ecevit_universitesi_iibf_isbirligi_ile_finansal_okuryazarlik%2C_turk_vergi_sistemi_ve_bakanligimizda_kariyer_firsatlari_konulu_seminer_duzenlendi.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[2027’ye Girerken Vergide Riskler ve Fırsatlar” Konulu Seminer Gerçekleştirildi]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19749_2027ye_girerken_vergide_riskler_ve_firsatlar_konulu_seminer_gerceklestirildi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19749_2027ye_girerken_vergide_riskler_ve_firsatlar_konulu_seminer_gerceklestirildi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Tarım ve Kırsal Kalkınmayı Destekleme Kurumu Burdur İl Kordinatörü Sn. Dr. Hasan ASAN, Defterdarlığımızı ziyaret etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19744_tarim_ve_kirsal_kalkinmayi_destekleme_kurumu_burdur_il_kordinatoru_sn._dr._hasan_asan%2C_defterdarligimizi_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19744_tarim_ve_kirsal_kalkinmayi_destekleme_kurumu_burdur_il_kordinatoru_sn._dr._hasan_asan%2C_defterdarligimizi_ziyaret_etti.</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
         </item>
@@ -72,6 +184,14 @@
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Defterdarımız Sn. Cemil MÜSEVİTOĞLU Anadolu Üniversitesi'nde Düzenlenen "Vergi, Vergi Bilinci, Servetlerin Vergilendirilmesi ve Mali Müşavirlik Mesleği" Konulu Panele Katıldı.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19755_defterdarimiz_sn._cemil_musevitoglu_anadolu_universitesinde_duzenlenen_vergi%2C_vergi_bilinci%2C_servetlerin_vergilendirilmesi_ve_mali_musavirlik_meslegi_konulu_panele_katildi.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19755_defterdarimiz_sn._cemil_musevitoglu_anadolu_universitesinde_duzenlenen_vergi%2C_vergi_bilinci%2C_servetlerin_vergilendirilmesi_ve_mali_musavirlik_meslegi_konulu_panele_katildi.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[12107 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı]]></title>
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19730_12107_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi</link>
@@ -84,6 +204,14 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19732_kaymakam_adayi_sayin_burak_kara%2C_corum_defterdari_sayin_erkan_cigeri_makaminda_ziyaret_etti.</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19732_kaymakam_adayi_sayin_burak_kara%2C_corum_defterdari_sayin_erkan_cigeri_makaminda_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Sakarya Üniversitesi Maliye Topluluğu Öğrencileri Sakarya Defterdarlığı ve Gümrükönü Vergi Dairesi Müdürlüğünü Ziyaret Etti]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19743_sakarya_universitesi_maliye_toplulugu_ogrencileri_sakarya_defterdarligi_ve_gumrukonu_vergi_dairesi_mudurlugunu_ziyaret_etti</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19743_sakarya_universitesi_maliye_toplulugu_ogrencileri_sakarya_defterdarligi_ve_gumrukonu_vergi_dairesi_mudurlugunu_ziyaret_etti</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
         </item>
@@ -128,10 +256,10 @@
             <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Prof.Dr. Tansu Çiller Ticaret ve Meslek Lisesinde Vergi Bilinci Eğitimi ve Kariyer Günü Semineri Düzenlenmiştir]]></title>
+            <title><![CDATA[Prof.Dr. Tansu Çiller Ticaret ve Meslek Lisesinde Vergi Bilinci Eğitimi Düzenlenmiştir]]></title>
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19724_prof.dr._tansu_ciller_ticaret_ve_meslek_lisesinde_vergi_bilinci_egitimi_ve_kariyer_gunu_semineri_duzenlenmistir</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19724_prof.dr._tansu_ciller_ticaret_ve_meslek_lisesinde_vergi_bilinci_egitimi_ve_kariyer_gunu_semineri_duzenlenmistir</guid>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19724_prof.dr._tansu_ciller_ticaret_ve_meslek_lisesinde_vergi_bilinci_egitimi_duzenlenmistir</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19724_prof.dr._tansu_ciller_ticaret_ve_meslek_lisesinde_vergi_bilinci_egitimi_duzenlenmistir</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
         </item>
@@ -278,134 +406,6 @@
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19695_stratejik_hedefler_ve_guclu_mali_yonetim_icin_bir_aradayiz</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Tokat Ticaret ve Sanayi Odasına ziyaret.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19721_tokat_ticaret_ve_sanayi_odasina_ziyaret.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19721_tokat_ticaret_ve_sanayi_odasina_ziyaret.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[İzmir Defterdarlığı Olarak LÖSEV İçin Mandalina Topladık !]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19693_izmir_defterdarligi_olarak_losev_icin_mandalina_topladik_</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19693_izmir_defterdarligi_olarak_losev_icin_mandalina_topladik_</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Defterdarımız Sn. Recep SERDAR, Zonguldak Valisi Sn. Yılmaz DORUK'u Ziyaret Etti.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19694_defterdarimiz_sn._recep_serdar%2C_zonguldak_valisi_sn._yilmaz_doruku_ziyaret_etti.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19694_defterdarimiz_sn._recep_serdar%2C_zonguldak_valisi_sn._yilmaz_doruku_ziyaret_etti.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Vergi Borçlarının Yıllık %18 Oranında Tecil Faiziyle Taksitlendirilmesine İlişkin Rehber ve İnfografik Yayımlandı]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19691_vergi_borclarinin_yillik_18_oraninda_tecil_faiziyle_taksitlendirilmesine_iliskin_rehber_ve_infografik_yayimlandi</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19691_vergi_borclarinin_yillik_18_oraninda_tecil_faiziyle_taksitlendirilmesine_iliskin_rehber_ve_infografik_yayimlandi</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Defterdarımızdan Rize Esnaf ve Sanatkârları Odaları Birliğine Ziyaret]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19696_defterdarimizdan_rize_esnaf_ve_sanatk%C3%A2rlari_odalari_birligine_ziyaret</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19696_defterdarimizdan_rize_esnaf_ve_sanatk%C3%A2rlari_odalari_birligine_ziyaret</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Vefat Eden Çalışma Arkadaşımız Kadriye YARAR için Defterdarlığımız Protokol Girişinde Tören Düzenlendi.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19689_vefat_eden_calisma_arkadasimiz_kadriye_yarar_icin_defterdarligimiz_protokol_girisinde_toren_duzenlendi.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19689_vefat_eden_calisma_arkadasimiz_kadriye_yarar_icin_defterdarligimiz_protokol_girisinde_toren_duzenlendi.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Defterdarlığımız konferans salonunda, denetim ve yoklama görevini icra eden personelimize " Yetkisiz Döviz Alım Satımına Yönelik Denetimleri " hakkında eğitim düzenlenmiştir.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19722_defterdarligimiz_konferans_salonunda%2C_denetim_ve_yoklama_gorevini_icra_eden_personelimize__yetkisiz_doviz_alim_satimina_yonelik_denetimleri__hakkinda_egitim_duzenlenmistir.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19722_defterdarligimiz_konferans_salonunda%2C_denetim_ve_yoklama_gorevini_icra_eden_personelimize__yetkisiz_doviz_alim_satimina_yonelik_denetimleri__hakkinda_egitim_duzenlenmistir.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Ulusal Staj Programı 2027 Başvuruları Başladı]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19702_ulusal_staj_programi_2027_basvurulari_basladi</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19702_ulusal_staj_programi_2027_basvurulari_basladi</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Üstün Başarı Belgesi İle Ödüllendirilen Muhasebe Uzmanı Zeynep KOCABAŞ'a Belgesi Defterdarımız Güngör GÖNÜLTAŞ Tarafından Takdim Edilmiştir]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19687_ustun_basari_belgesi_ile_odullendirilen_muhasebe_uzmani_zeynep_kocabasa_belgesi_defterdarimiz_gungor_gonultas_tarafindan_takdim_edilmistir</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19687_ustun_basari_belgesi_ile_odullendirilen_muhasebe_uzmani_zeynep_kocabasa_belgesi_defterdarimiz_gungor_gonultas_tarafindan_takdim_edilmistir</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Çukurova Üniversitesi Rektör Yardımcısı Prof. Dr. Hüseyin AKILLI, Beraberinde Heyetle Defterdarımız Sayın Ahmet BALIKCI'yı Makamında Ziyaret etti]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19690_cukurova_universitesi_rektor_yardimcisi_prof._dr._huseyin_akilli%2C_beraberinde_heyetle_defterdarimiz_sayin_ahmet_balikciyi_makaminda_ziyaret_etti</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19690_cukurova_universitesi_rektor_yardimcisi_prof._dr._huseyin_akilli%2C_beraberinde_heyetle_defterdarimiz_sayin_ahmet_balikciyi_makaminda_ziyaret_etti</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Defterdarlığımızda iki ay süreyle görevlendirilen Devlet Gelir Uzman Yardımcıları, ilk ay vergi dairelerinde, ikinci ay ise Defterdarlığımız merkez birimlerinde farklı müdürlüklerde yürütülen iş ve işlemlere katılarak mesleki bilgi ve deneyim paylaşımı gerçekleştirmişlerdir.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19692_defterdarligimizda_iki_ay_sureyle_gorevlendirilen_devlet_gelir_uzman_yardimcilari%2C_ilk_ay_vergi_dairelerinde%2C_ikinci_ay_ise_defterdarligimiz_merkez_birimlerinde_farkli_mudurluklerde_yurutulen_is_ve_islemlere_katilarak_mesleki_bilgi_ve_deneyim_paylasimi_gerceklestirmislerdir._</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19692_defterdarligimizda_iki_ay_sureyle_gorevlendirilen_devlet_gelir_uzman_yardimcilari%2C_ilk_ay_vergi_dairelerinde%2C_ikinci_ay_ise_defterdarligimiz_merkez_birimlerinde_farkli_mudurluklerde_yurutulen_is_ve_islemlere_katilarak_mesleki_bilgi_ve_deneyim_paylasimi_gerceklestirmislerdir._</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Defterdarımız Serkan Mehmet ERSOY Edremit Vergi Dairesi Müdürlüğü, 4 Nolu Muhasebe Müdürlüğü ve Havran Vergi Dairesi Müdürlüğünü Ziyaret Etmiştir.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19704_defterdarimiz_serkan_mehmet_ersoy_edremit_vergi_dairesi_mudurlugu%2C_4_nolu_muhasebe_mudurlugu_ve_havran_vergi_dairesi_mudurlugunu_ziyaret_etmistir.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19704_defterdarimiz_serkan_mehmet_ersoy_edremit_vergi_dairesi_mudurlugu%2C_4_nolu_muhasebe_mudurlugu_ve_havran_vergi_dairesi_mudurlugunu_ziyaret_etmistir.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[DİYADİN İLÇEMİZDE VERGİ BİLİNCİ GELİŞTİRME EĞİTİMLERİ GERÇEKLEŞTİRİLDİ]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19679_diyadin_ilcemizde_vergi_bilinci_gelistirme_egitimleri_gerceklestirildi</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19679_diyadin_ilcemizde_vergi_bilinci_gelistirme_egitimleri_gerceklestirildi</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[MUHASEBE UZMAN YARDIMCILARIMIZIN TEMEL EĞİTİM SINAVI GERÇEKLEŞTİRİLDİ]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19680_muhasebe_uzman_yardimcilarimizin_temel_egitim_sinavi_gerceklestirildi</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19680_muhasebe_uzman_yardimcilarimizin_temel_egitim_sinavi_gerceklestirildi</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[3 ARALIK DÜNYA ENGELLİLER GÜNÜ]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19677_3_aralik_dunya_engelliler_gunu</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19677_3_aralik_dunya_engelliler_gunu</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Defterdarlığımızca Karabük Safranbolu Altın Safran İlkokulu'nda Vergi Bilinci Eğitim Semineri düzenlendi.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19676_defterdarligimizca_karabuk_safranbolu_altin_safran_ilkokulunda_vergi_bilinci_egitim_semineri_duzenlendi.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19676_defterdarligimizca_karabuk_safranbolu_altin_safran_ilkokulunda_vergi_bilinci_egitim_semineri_duzenlendi.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
