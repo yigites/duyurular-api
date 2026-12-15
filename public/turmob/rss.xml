@@ -4,9 +4,25 @@
         <description><![CDATA[TÜRMOB Haberler sayfasındaki duyuruların RSS versiyonu]]></description>
         <link>https://yigites.github.io/duyurular-api/turmob</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 13 Dec 2026 20:52:47 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 00:27:20 GMT</lastBuildDate>
         <atom:link href="https://yigites.github.io/duyurular-api/turmob/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[tr]]></language>
+        <item>
+            <title><![CDATA[Basit Usulden Gerçek Usule Geçiş Excel Tespit Robotunun Kullanıma Açılması Hakkında Duyuru (2027 Yılı İçin)]]></title>
+            <description><![CDATA[Kaynak: turmob.org.tr]]></description>
+            <link>https://www.turmob.org.tr/haberler/ca632333-c6c9-40c8-b9d3-544bb1a05ec1/basit-usulden-gercek-usule-gecis-excel-tespit-robotunun-kullanima-acilmasi-hakkinda-duyuru--2027-yil</link>
+            <guid isPermaLink="true">https://www.turmob.org.tr/haberler/ca632333-c6c9-40c8-b9d3-544bb1a05ec1/basit-usulden-gercek-usule-gecis-excel-tespit-robotunun-kullanima-acilmasi-hakkinda-duyuru--2027-yil</guid>
+            <category><![CDATA[TURMOB Haberler]]></category>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Tacirlerde Defter Tutma Usulünün Tespitine İlişkin Hesaplama Aracının Kullanıma Açılması Hakkında Duyuru (2027 Yılı İçin)]]></title>
+            <description><![CDATA[Kaynak: turmob.org.tr]]></description>
+            <link>https://www.turmob.org.tr/haberler/a7cf4021-446d-4348-a9df-217e20e56f27/tacirlerde-defter-tutma-usulunun-tespitine-iliskin-hesaplama-aracinin-kullanima-acilmasi-hakkinda-du</link>
+            <guid isPermaLink="true">https://www.turmob.org.tr/haberler/a7cf4021-446d-4348-a9df-217e20e56f27/tacirlerde-defter-tutma-usulunun-tespitine-iliskin-hesaplama-aracinin-kullanima-acilmasi-hakkinda-du</guid>
+            <category><![CDATA[TURMOB Haberler]]></category>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Bağımsız Denetçiler İçin KGK Onaylı Sürekli Uzaktan Eğitim Programları Başlıyor]]></title>
             <description><![CDATA[Kaynak: turmob.org.tr]]></description>
@@ -70,22 +86,6 @@
             <guid isPermaLink="true">https://www.turmob.org.tr/haberler/13d5b433-e288-4600-8305-ba0ad48a3d55/hizmet-akdiyle-calisan-meslek-mensuplarina-e-imzali-faaliyet-belgesi-kolayligi</guid>
             <category><![CDATA[TURMOB Haberler]]></category>
             <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Mesleğimizin Temelinde Etik, İmzamızın Arkasında Güven Var]]></title>
-            <description><![CDATA[Kaynak: turmob.org.tr]]></description>
-            <link>https://www.turmob.org.tr/haberler/bb4a53b1-d7f9-471b-88cd-43706115dc66/meslegimizin-temelinde-etik--imzamizin-arkasinda-guven-var</link>
-            <guid isPermaLink="true">https://www.turmob.org.tr/haberler/bb4a53b1-d7f9-471b-88cd-43706115dc66/meslegimizin-temelinde-etik--imzamizin-arkasinda-guven-var</guid>
-            <category><![CDATA[TURMOB Haberler]]></category>
-            <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Kooperatifler İçin Dış Denetçi Eğitimleri Devam Ediyor | Kasım 2026]]></title>
-            <description><![CDATA[Kaynak: turmob.org.tr]]></description>
-            <link>https://www.turmob.org.tr/haberler/ac5e0024-4b9a-45c6-b7e3-b0d9adf7c288/kooperatifler-icin-dis-denetci-egitimleri-devam-ediyor---kasim-2026</link>
-            <guid isPermaLink="true">https://www.turmob.org.tr/haberler/ac5e0024-4b9a-45c6-b7e3-b0d9adf7c288/kooperatifler-icin-dis-denetci-egitimleri-devam-ediyor---kasim-2026</guid>
-            <category><![CDATA[TURMOB Haberler]]></category>
-            <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
