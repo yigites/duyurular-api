@@ -4,7 +4,7 @@
         <description><![CDATA[Gelir İdaresi Başkanlığı güncel duyurularından oluşan RSS]]></description>
         <link>https://yigites.github.io/duyurular-api/gib</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 00:27:17 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 01:52:55 GMT</lastBuildDate>
         <atom:link href="https://yigites.github.io/duyurular-api/gib/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[tr]]></language>
         <item>
@@ -14,6 +14,46 @@
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19733_isgucu_uyum_programi_iyup_kapsaminda_istenilen_belgeler.</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[AĞRI TİCARET VE SANAYİ ODASINA "DÜŞÜK ORANLI TECİL VE TAKSİTLENDİRME" BİLGİLENDİRME ZİYARETİ]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19765_agri_ticaret_ve_sanayi_odasina_dusuk_oranli_tecil_ve_taksitlendirme_bilgilendirme_ziyareti</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19765_agri_ticaret_ve_sanayi_odasina_dusuk_oranli_tecil_ve_taksitlendirme_bilgilendirme_ziyareti</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA["Vergilerle Büyüyen Türkiye" konulu öykü yarışması düzenlenecektir]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/15635_vergilerle_buyuyen_turkiye_konulu_oyku_yarismasi_duzenlenecektir</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/15635_vergilerle_buyuyen_turkiye_konulu_oyku_yarismasi_duzenlenecektir</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Susurluk Kaymakamı Turgut GÜLEN'in Defterdarlığımıza Ziyareti]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19764_susurluk_kaymakami_turgut_gulenin_defterdarligimiza_ziyareti</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19764_susurluk_kaymakami_turgut_gulenin_defterdarligimiza_ziyareti</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Defterdarımız Sn. Recep SERDAR, Gökçebey Vergi Dairesi Müdürlüğü'nü Ziyaret Etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19763_defterdarimiz_sn._recep_serdar%2C_gokcebey_vergi_dairesi_mudurlugunu_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19763_defterdarimiz_sn._recep_serdar%2C_gokcebey_vergi_dairesi_mudurlugunu_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Valimiz Sayın Dr. Serdal KARTAL’dan Meditex Tekstil’e Ziyaret]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19766_valimiz_sayin_dr._serdal_kartaldan_meditex_tekstile_ziyaret</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19766_valimiz_sayin_dr._serdal_kartaldan_meditex_tekstile_ziyaret</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Müdürlük Sınavını Kazanan Müdür Yardımcılarımız, Defterdarımız Sayın Halil İbrahim TEMİZ'i Makamında Ziyaret Etti.]]></title>
@@ -364,46 +404,6 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19703_defterdarimiz_husna_yildizin_esnaf_ziyareti</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19703_defterdarimiz_husna_yildizin_esnaf_ziyareti</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Samsun İl Jandarma Komutanı Sayın Bahittin Murat YAKIN, Defterdarımız Sayın Halil İbrahim TEMİZ'i Ziyaret Etti.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19719_samsun_il_jandarma_komutani_sayin_bahittin_murat_yakin%2C_defterdarimiz_sayin_halil_ibrahim_temizi_ziyaret_etti.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19719_samsun_il_jandarma_komutani_sayin_bahittin_murat_yakin%2C_defterdarimiz_sayin_halil_ibrahim_temizi_ziyaret_etti.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[21 Seri Nolu Tahsilat Genel Tebliği, Değerlendirme Toplantısı Defterdarımız Sn. Cemil MÜSEVİTOĞLU Başkanlığında Yapıldı.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19705_21_seri_nolu_tahsilat_genel_tebligi%2C_degerlendirme_toplantisi_defterdarimiz_sn._cemil_musevitoglu_baskanliginda_yapildi.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19705_21_seri_nolu_tahsilat_genel_tebligi%2C_degerlendirme_toplantisi_defterdarimiz_sn._cemil_musevitoglu_baskanliginda_yapildi.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[VERGİ BORÇLARININ YILLIK %18 ORANINDA TECİL FAİZİYLE TAKSİTLENDİRİLMESİ]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19701_vergi_borclarinin_yillik_18_oraninda_tecil_faiziyle_taksitlendirilmesi</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19701_vergi_borclarinin_yillik_18_oraninda_tecil_faiziyle_taksitlendirilmesi</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Çorum Defterdarı Sayın Erkan CİĞER, Erol Olçok Eğitim ve Araştırma Hastanesi Beşhekimi Sayın Muhammed GÖMEÇ'i ziyaret etti.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19718_corum_defterdari_sayin_erkan_ciger%2C_erol_olcok_egitim_ve_arastirma_hastanesi_beshekimi_sayin_muhammed_gomeci_ziyaret_etti.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19718_corum_defterdari_sayin_erkan_ciger%2C_erol_olcok_egitim_ve_arastirma_hastanesi_beshekimi_sayin_muhammed_gomeci_ziyaret_etti.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[AĞRI TİCARET BORSASINA  "DÜŞÜK ORANLI TECİL VE TAKSİTLENDİRME" BİLGİLENDİRME ZİYARETİ]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19700_agri_ticaret_borsasina__dusuk_oranli_tecil_ve_taksitlendirme_bilgilendirme_ziyareti</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19700_agri_ticaret_borsasina__dusuk_oranli_tecil_ve_taksitlendirme_bilgilendirme_ziyareti</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
         </item>
