@@ -4,7 +4,7 @@
         <description><![CDATA[Gelir İdaresi Başkanlığı güncel duyurularından oluşan RSS]]></description>
         <link>https://yigites.github.io/duyurular-api/gib</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 16:40:39 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 12:20:06 GMT</lastBuildDate>
         <atom:link href="https://yigites.github.io/duyurular-api/gib/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[tr]]></language>
         <item>
@@ -14,6 +14,46 @@
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19733_isgucu_uyum_programi_iyup_kapsaminda_istenilen_belgeler.</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[ESMMM Odası Başkanı Sn. Ersin KARAKOÇ ve Bşk. Yrd. Sn. İlhan GÜLCÜ, Defterdarımız Sn. Cemil MÜSEVİTOĞLU'nu Ziyaret Etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19786_esmmm_odasi_baskani_sn._ersin_karakoc_ve_bsk._yrd._sn._ilhan_gulcu%2C_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19786_esmmm_odasi_baskani_sn._ersin_karakoc_ve_bsk._yrd._sn._ilhan_gulcu%2C_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Veda Yemeği Düzenlendi.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19783_veda_yemegi_duzenlendi.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19783_veda_yemegi_duzenlendi.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Organize Sanayi Bölge Başkanı Sn. Nadir KÜPELİ Defterdarımız Sn. Cemil MÜSEVİTOĞLU'nu Ziyaret Etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19785_organize_sanayi_bolge_baskani_sn._nadir_kupeli_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19785_organize_sanayi_bolge_baskani_sn._nadir_kupeli_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Eski Sivrihisar Belediye Başkanı ve Eskişehir'li İş İnsanı Sn. Hamid YÜZÜGÜLLÜ Defterdarımız Sn. Cemil MÜSEVİTOĞLU'nu Ziyaret Etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19784_eski_sivrihisar_belediye_baskani_ve_eskisehirli_is_insani_sn._hamid_yuzugullu_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19784_eski_sivrihisar_belediye_baskani_ve_eskisehirli_is_insani_sn._hamid_yuzugullu_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Defterdarımızdan Esnaf Ziyareti]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19777_defterdarimizdan_esnaf_ziyareti</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19777_defterdarimizdan_esnaf_ziyareti</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Kurumumuzun Üniversite Ziyaretleri – Ankara Sosyal Bilimler Üniversitesi]]></title>
@@ -60,6 +100,14 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19769_vergi_usul_kanunu_genel_tebligi_sira_no%3A_465nde_degisiklik_yapilmasina_dair_teblig_sira_no%3A_601_resmi_gazetede_yayimlandi</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19769_vergi_usul_kanunu_genel_tebligi_sira_no%3A_465nde_degisiklik_yapilmasina_dair_teblig_sira_no%3A_601_resmi_gazetede_yayimlandi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Defterdarımız Sn. Cemil MÜSEVİTOĞLU, Organize Sanayi Bölgesi Başkanlığı'nın Düzenlediği Kahvaltı Etkinliğine Katıldı.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19782_defterdarimiz_sn._cemil_musevitoglu%2C_organize_sanayi_bolgesi_baskanliginin_duzenledigi_kahvalti_etkinligine_katildi.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19782_defterdarimiz_sn._cemil_musevitoglu%2C_organize_sanayi_bolgesi_baskanliginin_duzenledigi_kahvalti_etkinligine_katildi.</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
         </item>
@@ -358,54 +406,6 @@
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19743_sakarya_universitesi_maliye_toplulugu_ogrencileri_sakarya_defterdarligi_ve_gumrukonu_vergi_dairesi_mudurlugunu_ziyaret_etti</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Vergi Dairesi Müdürlüğü Sınavı Sonucu Açıklandı]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19729_vergi_dairesi_mudurlugu_sinavi_sonucu_aciklandi</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19729_vergi_dairesi_mudurlugu_sinavi_sonucu_aciklandi</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Doğa Koruma ve Milli Parklar 4. Bölge Müdürlüğü Ziyareti.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19727_doga_koruma_ve_milli_parklar_4._bolge_mudurlugu_ziyareti.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19727_doga_koruma_ve_milli_parklar_4._bolge_mudurlugu_ziyareti.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Valimiz Sayın Dr. Yavuz Selim Akkoç, kurum ziyaretleri kapsamında Artvin İl Defterdarlığını ziyaret etti]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19731_valimiz_sayin_dr._yavuz_selim_akkoc%2C_kurum_ziyaretleri_kapsaminda_artvin_il_defterdarligini_ziyaret_etti</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19731_valimiz_sayin_dr._yavuz_selim_akkoc%2C_kurum_ziyaretleri_kapsaminda_artvin_il_defterdarligini_ziyaret_etti</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Emeklilik Veda Yemeği]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19739_emeklilik_veda_yemegi</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19739_emeklilik_veda_yemegi</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Defterdarımız Sayın Doğan ADIGÜZEL, Gelir İdaresi Grup Müdürümüz Sayın Murat DÖNMEZ ile beraberindeki heyet, Kırklareli Ticaret ve Sanayi Odası Yönetim Kurulu Başkanı Sayın İsmail Hakkı ÖZSAN'ı  ziyaret ettiler.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19716_defterdarimiz_sayin_dogan_adiguzel%2C_gelir_idaresi_grup_mudurumuz_sayin_murat_donmez_ile_beraberindeki_heyet%2C_kirklareli_ticaret_ve_sanayi_odasi_yonetim_kurulu_baskani_sayin_ismail_hakki_ozsani__ziyaret_ettiler.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19716_defterdarimiz_sayin_dogan_adiguzel%2C_gelir_idaresi_grup_mudurumuz_sayin_murat_donmez_ile_beraberindeki_heyet%2C_kirklareli_ticaret_ve_sanayi_odasi_yonetim_kurulu_baskani_sayin_ismail_hakki_ozsani__ziyaret_ettiler.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Prof.Dr. Tansu Çiller Ticaret ve Meslek Lisesinde Vergi Bilinci Eğitimi Düzenlenmiştir]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19724_prof.dr._tansu_ciller_ticaret_ve_meslek_lisesinde_vergi_bilinci_egitimi_duzenlenmistir</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19724_prof.dr._tansu_ciller_ticaret_ve_meslek_lisesinde_vergi_bilinci_egitimi_duzenlenmistir</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
