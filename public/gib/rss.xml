@@ -4,7 +4,7 @@
         <description><![CDATA[Gelir İdaresi Başkanlığı güncel duyurularından oluşan RSS]]></description>
         <link>https://yigites.github.io/duyurular-api/gib</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 11:57:30 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 11:28:09 GMT</lastBuildDate>
         <atom:link href="https://yigites.github.io/duyurular-api/gib/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[tr]]></language>
         <item>
@@ -14,6 +14,22 @@
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19733_isgucu_uyum_programi_iyup_kapsaminda_istenilen_belgeler.</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[20 Mart 2027 Tarihinde Gelir İdaresi Grup Müdürlüğü Sınavı Yapılacaktır]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19800_20_mart_2027_tarihinde_gelir_idaresi_grup_mudurlugu_sinavi_yapilacaktir</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19800_20_mart_2027_tarihinde_gelir_idaresi_grup_mudurlugu_sinavi_yapilacaktir</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Defterdarımız Sn. Cemil MÜSEVİTOĞLU, Eti Gıda Sanayi A.Ş. Muhasebe Direktörü Sn. Yalçın UYANIK'ı Ziyaret Etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19801_defterdarimiz_sn._cemil_musevitoglu%2C_eti_gida_sanayi_a.s._muhasebe_direktoru_sn._yalcin_uyaniki_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19801_defterdarimiz_sn._cemil_musevitoglu%2C_eti_gida_sanayi_a.s._muhasebe_direktoru_sn._yalcin_uyaniki_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Defterdarlıkların Kuruluş ve Görev Yönetmeliği Resmi Gazete’de Yayımlandı]]></title>
@@ -76,6 +92,14 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19787_baskanligimizca_katma_deger_vergisi_genel_uygulama_tebliginde_degisiklik_yapilmasina_dair_teblig_seri_no%3A_59_taslagi_hazirlanmistir</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19787_baskanligimizca_katma_deger_vergisi_genel_uygulama_tebliginde_degisiklik_yapilmasina_dair_teblig_seri_no%3A_59_taslagi_hazirlanmistir</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Defterdarımız Sn. Cemil MÜSEVİTOĞLU Eskişehir Deliklitaş Sağlıklı Hayat Merkezini Ziyaret Etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19802_defterdarimiz_sn._cemil_musevitoglu_eskisehir_deliklitas_saglikli_hayat_merkezini_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19802_defterdarimiz_sn._cemil_musevitoglu_eskisehir_deliklitas_saglikli_hayat_merkezini_ziyaret_etti.</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
         </item>
@@ -380,30 +404,6 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19747_cumhuriyet_savcisi_sn._mehmet_ozel%2C_defterdarimiz_sn._cemil_musevitogluna_veda_ziyaretinde_bulundu.</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19747_cumhuriyet_savcisi_sn._mehmet_ozel%2C_defterdarimiz_sn._cemil_musevitogluna_veda_ziyaretinde_bulundu.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[İŞGÜCÜ UYUM PROGRAMI (İUP) DUYURUSU !!!]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19746_isgucu_uyum_programi_iup_duyurusu_</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19746_isgucu_uyum_programi_iup_duyurusu_</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Adalet ve Kalkınma Partisi İl Başkan Yardımcısı Sn. Mehmet Fatih ÖZLÜ, Defterdarımız Sn. Cemil MÜSEVİTOĞLU'nu Ziyaret Etti.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19745_adalet_ve_kalkinma_partisi_il_baskan_yardimcisi_sn._mehmet_fatih_ozlu%2C_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19745_adalet_ve_kalkinma_partisi_il_baskan_yardimcisi_sn._mehmet_fatih_ozlu%2C_defterdarimiz_sn._cemil_musevitoglunu_ziyaret_etti.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Defterdarımız Sn. Cemil MÜSEVİTOĞLU, Atayurt Okulu'nu Ziyaret Etti.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19742_defterdarimiz_sn._cemil_musevitoglu%2C_atayurt_okulunu_ziyaret_etti.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19742_defterdarimiz_sn._cemil_musevitoglu%2C_atayurt_okulunu_ziyaret_etti.</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
         </item>
