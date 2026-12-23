@@ -4,7 +4,7 @@
         <description><![CDATA[Gelir İdaresi Başkanlığı güncel duyurularından oluşan RSS]]></description>
         <link>https://yigites.github.io/duyurular-api/gib</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 13:27:45 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 13:04:32 GMT</lastBuildDate>
         <atom:link href="https://yigites.github.io/duyurular-api/gib/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[tr]]></language>
         <item>
@@ -14,6 +14,30 @@
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19733_isgucu_uyum_programi_iyup_kapsaminda_istenilen_belgeler.</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Valimiz Sayın Dr. Serdar KARTAL’dan Muratbey Peynirleri Firmasına Ziyaret]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19823_valimiz_sayin_dr._serdar_kartaldan_muratbey_peynirleri_firmasina_ziyaret</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19823_valimiz_sayin_dr._serdar_kartaldan_muratbey_peynirleri_firmasina_ziyaret</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Vergi Bilincini Geliştirme Etkinlikleri]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19822_vergi_bilincini_gelistirme_etkinlikleri</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19822_vergi_bilincini_gelistirme_etkinlikleri</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Kocaeli Şoförler ve Otomobilciler Esnaf Odası Ziyaret Edilmiştir.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19824_kocaeli_soforler_ve_otomobilciler_esnaf_odasi_ziyaret_edilmistir.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19824_kocaeli_soforler_ve_otomobilciler_esnaf_odasi_ziyaret_edilmistir.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[SİGARAYI BIRAKMA POLİKLİNİĞİ HİZMETİ]]></title>
@@ -382,30 +406,6 @@
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19767_12131_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bitlis Defterdarlığı Vergi Daireleri Değerlendirme Toplantısı]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19776_bitlis_defterdarligi_vergi_daireleri_degerlendirme_toplantisi</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19776_bitlis_defterdarligi_vergi_daireleri_degerlendirme_toplantisi</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Hakkari Üniversitesi İktisadi ve İdari Bilimler Fakültesi Maliye Bölümünden Defterdarımıza Ziyaret]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19775_hakkari_universitesi_iktisadi_ve_idari_bilimler_fakultesi_maliye_bolumunden_defterdarimiza_ziyaret</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19775_hakkari_universitesi_iktisadi_ve_idari_bilimler_fakultesi_maliye_bolumunden_defterdarimiza_ziyaret</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[AĞRI TİCARET VE SANAYİ ODASINA "DÜŞÜK ORANLI TECİL VE TAKSİTLENDİRME" BİLGİLENDİRME ZİYARETİ]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19765_agri_ticaret_ve_sanayi_odasina_dusuk_oranli_tecil_ve_taksitlendirme_bilgilendirme_ziyareti</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19765_agri_ticaret_ve_sanayi_odasina_dusuk_oranli_tecil_ve_taksitlendirme_bilgilendirme_ziyareti</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
