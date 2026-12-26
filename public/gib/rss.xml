@@ -4,7 +4,7 @@
         <description><![CDATA[Gelir İdaresi Başkanlığı güncel duyurularından oluşan RSS]]></description>
         <link>https://yigites.github.io/duyurular-api/gib</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 13:00:49 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 12:24:25 GMT</lastBuildDate>
         <atom:link href="https://yigites.github.io/duyurular-api/gib/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[tr]]></language>
         <item>
@@ -14,6 +14,14 @@
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19859_personele_tesekkur_belgesi_verilmesi_</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Yunus Emre Vakfı Sosyal Medya Etkileşim Paylaşımı]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19845_yunus_emre_vakfi_sosyal_medya_etkilesim_paylasimi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19845_yunus_emre_vakfi_sosyal_medya_etkilesim_paylasimi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Esnaf ve Sanatkarlar Odaları Birliği Başkanı Sn. Muharrem COŞKUN ve Şoförler ve Otomobilciler Esnaf Odası Başkanı Sn. Tunay KESKİN Defterdarımızı Ziyaret Etti.]]></title>
@@ -60,6 +68,14 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19858_basarili_personellere_tesekkur_belgesi_verilmesi_</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19858_basarili_personellere_tesekkur_belgesi_verilmesi_</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Kocaeli Serbest Muhasebeci Mali Müşavirler Odası (KSMMMO) İle Toplantı Yapılmıştır.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19867_kocaeli_serbest_muhasebeci_mali_musavirler_odasi_ksmmmo_ile_toplanti_yapilmistir.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19867_kocaeli_serbest_muhasebeci_mali_musavirler_odasi_ksmmmo_ile_toplanti_yapilmistir.</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
         </item>
@@ -160,6 +176,14 @@
             <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Denizli Berberler Odası’ndan Defterdarlığımıza Ziyaret]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19865_denizli_berberler_odasindan_defterdarligimiza_ziyaret</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19865_denizli_berberler_odasindan_defterdarligimiza_ziyaret</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[MÜSİAD  '' Türkiye'nin Üretici Gücü '' Doğu ve Güneydoğu İştişare Programı.]]></title>
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19834_musiad___turkiyenin_uretici_gucu__dogu_ve_guneydogu_istisare_programi.</link>
@@ -188,6 +212,14 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19822_vergi_bilincini_gelistirme_etkinlikleri</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19822_vergi_bilincini_gelistirme_etkinlikleri</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Denizli Serbest Muhasebeci ve Mali Müşavirler Odasından Defterdarlığımıza Ziyaret]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19864_denizli_serbest_muhasebeci_ve_mali_musavirler_odasindan_defterdarligimiza_ziyaret</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19864_denizli_serbest_muhasebeci_ve_mali_musavirler_odasindan_defterdarligimiza_ziyaret</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
         </item>
@@ -304,6 +336,14 @@
             <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[PAÜ Teknokent Genel Müdürlüğü’nden Defterdarlığımıza Ziyaret]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19866_pau_teknokent_genel_mudurlugunden_defterdarligimiza_ziyaret</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19866_pau_teknokent_genel_mudurlugunden_defterdarligimiza_ziyaret</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[İş Sağlığı ve Güvenliği Eğitimi]]></title>
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19803_is_sagligi_ve_guvenligi_egitimi</link>
@@ -366,46 +406,6 @@
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19797_defterdarliklarin_kurulus_ve_gorev_yonetmeligi_resmi_gazetede_yayimlandi</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Ondokuz Mayıs Üniversitesi Rektör Yardımcısı Defterdarlığımızı Ziyaret Etti.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19799_ondokuz_mayis_universitesi_rektor_yardimcisi_defterdarligimizi_ziyaret_etti.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19799_ondokuz_mayis_universitesi_rektor_yardimcisi_defterdarligimizi_ziyaret_etti.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Gelir Uzman Yardımcılığı Giriş Sınavında Başarılı Olarak Atanmaya Hak Kazanan Adaylara İlişkin Duyuru]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19796_gelir_uzman_yardimciligi_giris_sinavinda_basarili_olarak_atanmaya_hak_kazanan_adaylara_iliskin_duyuru</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19796_gelir_uzman_yardimciligi_giris_sinavinda_basarili_olarak_atanmaya_hak_kazanan_adaylara_iliskin_duyuru</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) Resmi Gazete’de Yayımlandı]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19794_gelir_vergisi_genel_tebligi_seri_no%3A_309nde_degisiklik_yapilmasina_dair_teblig_seri_no%3A_336_resmi_gazetede_yayimlandi</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19794_gelir_vergisi_genel_tebligi_seri_no%3A_309nde_degisiklik_yapilmasina_dair_teblig_seri_no%3A_336_resmi_gazetede_yayimlandi</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Anadolu Aslanları İş Adamları Derneği (ASKON) Kocaeli Şubesi Ziyaret Edilmiştir.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19798_anadolu_aslanlari_is_adamlari_dernegi_askon_kocaeli_subesi_ziyaret_edilmistir.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19798_anadolu_aslanlari_is_adamlari_dernegi_askon_kocaeli_subesi_ziyaret_edilmistir.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[AĞRI ESNAF VE SANATKARLAR ODALARI BİRLİĞİNE "DÜŞÜK ORANLI TECİL VE TAKSİTLENDİRME" BİLGİLENDİRME ZİYARETİ]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19791_agri_esnaf_ve_sanatkarlar_odalari_birligine_dusuk_oranli_tecil_ve_taksitlendirme_bilgilendirme_ziyareti</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19791_agri_esnaf_ve_sanatkarlar_odalari_birligine_dusuk_oranli_tecil_ve_taksitlendirme_bilgilendirme_ziyareti</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
