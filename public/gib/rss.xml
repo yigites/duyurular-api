@@ -4,16 +4,40 @@
         <description><![CDATA[Gelir İdaresi Başkanlığı güncel duyurularından oluşan RSS]]></description>
         <link>https://yigites.github.io/duyurular-api/gib</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 29 Dec 2026 14:30:39 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 13:38:38 GMT</lastBuildDate>
         <atom:link href="https://yigites.github.io/duyurular-api/gib/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[tr]]></language>
         <item>
-            <title><![CDATA[Personele Teşekkür Belgesi Verilmesi]]></title>
+            <title><![CDATA[2027 Yılı Vergi Takvimi Yayımlandı]]></title>
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19859_personele_tesekkur_belgesi_verilmesi_</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19859_personele_tesekkur_belgesi_verilmesi_</guid>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19910_2027_yili_vergi_takvimi_yayimlandi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19910_2027_yili_vergi_takvimi_yayimlandi</guid>
             <category><![CDATA[Güncel]]></category>
-            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi Resmi Gazete’de Yayımlandı]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19915_2027_yili_serbest_muhasebecilik%2C_serbest_muhasebeci_mali_musavirlik_ve_yeminli_mali_musavirlik_asgari_ucret_tarifesi_resmi_gazetede_yayimlandi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19915_2027_yili_serbest_muhasebecilik%2C_serbest_muhasebeci_mali_musavirlik_ve_yeminli_mali_musavirlik_asgari_ucret_tarifesi_resmi_gazetede_yayimlandi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Mimar Sinan Mesleki ve Teknik Anadolu Lisesi öğrencileri Defterdarlığımızı ziyaret etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19917_mimar_sinan_mesleki_ve_teknik_anadolu_lisesi_ogrencileri_defterdarligimizi_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19917_mimar_sinan_mesleki_ve_teknik_anadolu_lisesi_ogrencileri_defterdarligimizi_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Kırklareli İl Emniyet Müdürü Sayın Mustafa ÇAKIR Defterdarımız Sayın Doğan ADIGÜZEL'e iade-i ziyarette bulundu.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19916_kirklareli_il_emniyet_muduru_sayin_mustafa_cakir_defterdarimiz_sayin_dogan_adiguzele_iadei_ziyarette_bulundu.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19916_kirklareli_il_emniyet_muduru_sayin_mustafa_cakir_defterdarimiz_sayin_dogan_adiguzele_iadei_ziyarette_bulundu.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[9 Ocak 2027 Tarihinde Yapılacak Vergi Dairesi Müdür Yardımcılığı Sınavına Katılacak Adaylar ile Sınav Giriş Yerleri Açıklandı]]></title>
@@ -36,14 +60,6 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19911_karabuk_il_afet_ve_acil_durum_mudurlugu_tarafindan_defterdarligimizda_yangin_farkindalik_egitimi_ve_tatbikati_yapilmistir.</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19911_karabuk_il_afet_ve_acil_durum_mudurlugu_tarafindan_defterdarligimizda_yangin_farkindalik_egitimi_ve_tatbikati_yapilmistir.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[2027 Yılı Vergi Takvimi Yayımlandı]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19910_2027_yili_vergi_takvimi_yayimlandi</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19910_2027_yili_vergi_takvimi_yayimlandi</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
         </item>
@@ -148,6 +164,14 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19858_basarili_personellere_tesekkur_belgesi_verilmesi_</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19858_basarili_personellere_tesekkur_belgesi_verilmesi_</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Personele Teşekkür Belgesi Verilmesi]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19859_personele_tesekkur_belgesi_verilmesi_</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19859_personele_tesekkur_belgesi_verilmesi_</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
         </item>
@@ -380,30 +404,6 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19809_vergi_usul_kanunu_genel_teblig_taslagi_hakkinda_duyuru</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19809_vergi_usul_kanunu_genel_teblig_taslagi_hakkinda_duyuru</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[PATNOS SMMM İL TEMSİLCİLİĞİNE "DÜŞÜK ORANLI TECİL VE TAKSİTLENDİRME" BİLGİLENDİRME ZİYARETİ]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19813_patnos_smmm_il_temsilciligine_dusuk_oranli_tecil_ve_taksitlendirme_bilgilendirme_ziyareti</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19813_patnos_smmm_il_temsilciligine_dusuk_oranli_tecil_ve_taksitlendirme_bilgilendirme_ziyareti</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[PATNOS ESNAF VE SANATKARLAR ODASINA "DÜŞÜK ORANLI TECİL VE TAKSİTLENDİRME" BİLGİLENDİRME ZİYARETİ]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19812_patnos_esnaf_ve_sanatkarlar_odasina_dusuk_oranli_tecil_ve_taksitlendirme_bilgilendirme_ziyareti</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19812_patnos_esnaf_ve_sanatkarlar_odasina_dusuk_oranli_tecil_ve_taksitlendirme_bilgilendirme_ziyareti</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[PATNOS ŞOFÖRLER VE OTOMOBİLCİLER ODASINA "DÜŞÜK ORANLI TECİL VE TAKSİTLENDİRME" BİLGİLENDİRME ZİYARETİ]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19811_patnos_soforler_ve_otomobilciler_odasina_dusuk_oranli_tecil_ve_taksitlendirme_bilgilendirme_ziyareti</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19811_patnos_soforler_ve_otomobilciler_odasina_dusuk_oranli_tecil_ve_taksitlendirme_bilgilendirme_ziyareti</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
         </item>
