@@ -4,9 +4,17 @@
         <description><![CDATA[TÜRMOB Haberler sayfasındaki duyuruların RSS versiyonu]]></description>
         <link>https://yigites.github.io/duyurular-api/turmob</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 13:38:42 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 13:52:27 GMT</lastBuildDate>
         <atom:link href="https://yigites.github.io/duyurular-api/turmob/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[tr]]></language>
+        <item>
+            <title><![CDATA[Hazine ve Maliye Bakanlığına Sunulan 2027 Yılı Asgari Ücret Tarifesi]]></title>
+            <description><![CDATA[Kaynak: turmob.org.tr]]></description>
+            <link>https://www.turmob.org.tr/haberler/f4fe1a84-6e6c-4a41-bf47-0048d76fbaa1/hazine-ve-maliye-bakanligina-sunulan-2027-yili-asgari-ucret-tarifesi</link>
+            <guid isPermaLink="true">https://www.turmob.org.tr/haberler/f4fe1a84-6e6c-4a41-bf47-0048d76fbaa1/hazine-ve-maliye-bakanligina-sunulan-2027-yili-asgari-ucret-tarifesi</guid>
+            <category><![CDATA[TURMOB Haberler]]></category>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Bağımsız Denetçiler İçin KGK Onaylı Sürekli Uzaktan Eğitim Programları Başlıyor]]></title>
             <description><![CDATA[Kaynak: turmob.org.tr]]></description>
@@ -78,14 +86,6 @@
             <guid isPermaLink="true">https://www.turmob.org.tr/haberler/24883fe8-e18a-4adf-9b5f-b68ea0aaef86/2027-mali-musavirlik-tarifesi-gecmis-kayiplari-gidermeli</guid>
             <category><![CDATA[TURMOB Haberler]]></category>
             <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Temel Yapay Zeka Kullanım Eğitimi'nde 5. Dönem Başlıyor]]></title>
-            <description><![CDATA[Kaynak: turmob.org.tr]]></description>
-            <link>https://www.turmob.org.tr/haberler/154872cf-e505-48f7-be5d-393ad60e26d6/temel-yapay-zeka-kullanim-egitimi-nde-5--donem-basliyor</link>
-            <guid isPermaLink="true">https://www.turmob.org.tr/haberler/154872cf-e505-48f7-be5d-393ad60e26d6/temel-yapay-zeka-kullanim-egitimi-nde-5--donem-basliyor</guid>
-            <category><![CDATA[TURMOB Haberler]]></category>
-            <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>

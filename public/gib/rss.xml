@@ -4,7 +4,7 @@
         <description><![CDATA[Gelir İdaresi Başkanlığı güncel duyurularından oluşan RSS]]></description>
         <link>https://yigites.github.io/duyurular-api/gib</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 13:38:38 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 13:52:24 GMT</lastBuildDate>
         <atom:link href="https://yigites.github.io/duyurular-api/gib/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[tr]]></language>
         <item>
@@ -14,6 +14,78 @@
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19910_2027_yili_vergi_takvimi_yayimlandi</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Mehmet Sarrafoğlu Ortaokulunda Vergi Bilinci Eğitimi Düzenlendi]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19932_mehmet_sarrafoglu_ortaokulunda_vergi_bilinci_egitimi_duzenlendi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19932_mehmet_sarrafoglu_ortaokulunda_vergi_bilinci_egitimi_duzenlendi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Defterdarımız Sayın Serdar ESEN' in Yılbaşı Kutlama Mesajı]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19934_defterdarimiz_sayin_serdar_esen_in_yilbasi_kutlama_mesaji</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19934_defterdarimiz_sayin_serdar_esen_in_yilbasi_kutlama_mesaji</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Çorum Defterdarı Sayın Erkan CİĞER, Kubatoğlu Yumurta Yönetim Kurulu Başkanı Naki ÖZKUBAT'ı Ziyaret Etti.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19935_corum_defterdari_sayin_erkan_ciger%2C_kubatoglu_yumurta_yonetim_kurulu_baskani_naki_ozkubati_ziyaret_etti.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19935_corum_defterdari_sayin_erkan_ciger%2C_kubatoglu_yumurta_yonetim_kurulu_baskani_naki_ozkubati_ziyaret_etti.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[KPSS-2026/2 İle Gelir İdaresi Başkanlığı Merkez ve Taşra Teşkilatına Yerleştirilen Adaylara İlişkin Duyuru]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19927_kpss20262_ile_gelir_idaresi_baskanligi_merkez_ve_tasra_teskilatina_yerlestirilen_adaylara_iliskin_duyuru</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19927_kpss20262_ile_gelir_idaresi_baskanligi_merkez_ve_tasra_teskilatina_yerlestirilen_adaylara_iliskin_duyuru</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[12188 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19920_12188_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19920_12188_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[12187 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19919_12187_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19919_12187_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[12186 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19923_12186_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19923_12186_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[12185 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19924_12185_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19924_12185_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Vergi Bilincini Geliştirme Etkinlikleri]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19918_vergi_bilincini_gelistirme_etkinlikleri</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19918_vergi_bilincini_gelistirme_etkinlikleri</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi Resmi Gazete’de Yayımlandı]]></title>
@@ -152,6 +224,14 @@
             <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[BTSO 63. Grup Meslek Komitesinden Defterdarlığımıza Ziyaret]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19930_btso_63._grup_meslek_komitesinden_defterdarligimiza_ziyaret</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19930_btso_63._grup_meslek_komitesinden_defterdarligimiza_ziyaret</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Birim Amirleri Değerlendirme Toplantısı]]></title>
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19856_birim_amirleri_degerlendirme_toplantisi_</link>
@@ -228,6 +308,14 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19836_vanin_muradiye_ilcesinde_2021_aralik_2026_tarihlerinde_yasanan_5%2C7_ve_5%2C4_buyukluklerinde_depremler_nedeniyle_muradiye_vergi_dairesi_icin_yer_temini_saglanana_kadar_gecici_olarak_caldiran_vergi_dairesinde_hizmet_verecektir.</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19836_vanin_muradiye_ilcesinde_2021_aralik_2026_tarihlerinde_yasanan_5%2C7_ve_5%2C4_buyukluklerinde_depremler_nedeniyle_muradiye_vergi_dairesi_icin_yer_temini_saglanana_kadar_gecici_olarak_caldiran_vergi_dairesinde_hizmet_verecektir.</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Defterdarımız Sayın Hasan Aydınoğlundan Çankırı Küçük Sanayi Sitesi İşletmelerine Ziyaret.]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19925__defterdarimiz_sayin_hasan_aydinoglundan_cankiri_kucuk_sanayi_sitesi_isletmelerine_ziyaret.</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19925__defterdarimiz_sayin_hasan_aydinoglundan_cankiri_kucuk_sanayi_sitesi_isletmelerine_ziyaret.</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
         </item>
@@ -318,94 +406,6 @@
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19822_vergi_bilincini_gelistirme_etkinlikleri</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Denizli Serbest Muhasebeci ve Mali Müşavirler Odasından Defterdarlığımıza Ziyaret]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19864_denizli_serbest_muhasebeci_ve_mali_musavirler_odasindan_defterdarligimiza_ziyaret</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19864_denizli_serbest_muhasebeci_ve_mali_musavirler_odasindan_defterdarligimiza_ziyaret</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Kocaeli Şoförler ve Otomobilciler Esnaf Odası Ziyaret Edilmiştir.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19824_kocaeli_soforler_ve_otomobilciler_esnaf_odasi_ziyaret_edilmistir.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19824_kocaeli_soforler_ve_otomobilciler_esnaf_odasi_ziyaret_edilmistir.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Figen Sakallıoğlu Anadolu Lisesi'nde Vergi Bilinci Eğitimi Düzenlenmiştir]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19839_figen_sakallioglu_anadolu_lisesinde_vergi_bilinci_egitimi_duzenlenmistir</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19839_figen_sakallioglu_anadolu_lisesinde_vergi_bilinci_egitimi_duzenlenmistir</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Hakkari Vergi DairesiMüdürlüğü Çukurca Şubesi Adres Değişikliği]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19908_hakkari_vergi_dairesimudurlugu_cukurca_subesi_adres_degisikligi</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19908_hakkari_vergi_dairesimudurlugu_cukurca_subesi_adres_degisikligi</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[SİGARAYI BIRAKMA POLİKLİNİĞİ HİZMETİ]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19818_sigarayi_birakma_poliklinigi_hizmeti</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19818_sigarayi_birakma_poliklinigi_hizmeti</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Müdür Yardımcılığını Kazanıp Atanan Personelimiz Defterdarımızı Ziyaret Etti.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19819_mudur_yardimciligini_kazanip_atanan_personelimiz_defterdarimizi_ziyaret_etti.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19819_mudur_yardimciligini_kazanip_atanan_personelimiz_defterdarimizi_ziyaret_etti.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA["Taksilerde Mali Cihaz Zorunluluğu" Konulu Toplantı Defterdarımız Sn. Cemil MÜSEVİTOĞLU Başkanlığında Gerçekleştirildi.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19817_taksilerde_mali_cihaz_zorunlulugu_konulu_toplanti_defterdarimiz_sn._cemil_musevitoglu_baskanliginda_gerceklestirildi.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19817_taksilerde_mali_cihaz_zorunlulugu_konulu_toplanti_defterdarimiz_sn._cemil_musevitoglu_baskanliginda_gerceklestirildi.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Samsun Müsiad Başkanı Defterdarlığımızı Ziyaret Etti.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19816_samsun_musiad_baskani_defterdarligimizi_ziyaret_etti.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19816_samsun_musiad_baskani_defterdarligimizi_ziyaret_etti.</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Erenler Ortaokulu'nda Vergi Bilinci Eğitimi Düzenlendi]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19838_erenler_ortaokulunda_vergi_bilinci_egitimi_duzenlendi</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19838_erenler_ortaokulunda_vergi_bilinci_egitimi_duzenlendi</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştır]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19810_baskanligimizca_vergi_usul_kanunu_genel_tebliginde_degisiklik_yapilmasina_dair_tebligsira_no%3A507_taslagi_hazirlanmistir</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19810_baskanligimizca_vergi_usul_kanunu_genel_tebliginde_degisiklik_yapilmasina_dair_tebligsira_no%3A507_taslagi_hazirlanmistir</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Vergi Usul Kanunu Genel Tebliğ Taslağı Hakkında Duyuru]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19809_vergi_usul_kanunu_genel_teblig_taslagi_hakkinda_duyuru</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19809_vergi_usul_kanunu_genel_teblig_taslagi_hakkinda_duyuru</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
