@@ -4,9 +4,17 @@
         <description><![CDATA[Gelir İdaresi Başkanlığı güncel duyurularından oluşan RSS]]></description>
         <link>https://yigites.github.io/duyurular-api/gib</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 01 Jan 2027 14:28:41 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 12:59:04 GMT</lastBuildDate>
         <atom:link href="https://yigites.github.io/duyurular-api/gib/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[tr]]></language>
+        <item>
+            <title><![CDATA[Motorlu Taşıtlar Vergisi 1. Taksit Ödeme Dönemi Başladı]]></title>
+            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
+            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19909_motorlu_tasitlar_vergisi_1._taksit_odeme_donemi_basladi</link>
+            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19909_motorlu_tasitlar_vergisi_1._taksit_odeme_donemi_basladi</guid>
+            <category><![CDATA[Güncel]]></category>
+            <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Bazı Kanun ve Tebliğlerde Yer Alan Maktu Had ve Tutarların Yeniden Belirlenmesine İlişkin Tebliğler Resmi Gazete’ de Yayımlandı]]></title>
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
@@ -396,14 +404,6 @@
             <description><![CDATA[Kaynak: gib.gov.tr]]></description>
             <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19827_hakkari_defterdarligi_hakkari_vergi_dairesi_mudurlugune_bagli_cukurca_subesi_yeni_adresine_tasinmis_bulunmaktadir</link>
             <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19827_hakkari_defterdarligi_hakkari_vergi_dairesi_mudurlugune_bagli_cukurca_subesi_yeni_adresine_tasinmis_bulunmaktadir</guid>
-            <category><![CDATA[Güncel]]></category>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Defterdarımız Sn. Cemil MÜSEVİTOĞLU Eskişehir Şoförler Odası'nda Taksici Esnafına "Hasılat Esaslı Kazanç Sistemi" Hakkında Bilgilendirme Toplantısına Katıldı.]]></title>
-            <description><![CDATA[Kaynak: gib.gov.tr]]></description>
-            <link>https://www.gib.gov.tr/duyuru-arsivi/guncel/19825_defterdarimiz_sn._cemil_musevitoglu_eskisehir_soforler_odasinda_taksici_esnafina_hasilat_esasli_kazanc_sistemi_hakkinda_bilgilendirme_toplantisina_katildi.</link>
-            <guid isPermaLink="true">https://www.gib.gov.tr/duyuru-arsivi/guncel/19825_defterdarimiz_sn._cemil_musevitoglu_eskisehir_soforler_odasinda_taksici_esnafina_hasilat_esasli_kazanc_sistemi_hakkinda_bilgilendirme_toplantisina_katildi.</guid>
             <category><![CDATA[Güncel]]></category>
             <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
         </item>
